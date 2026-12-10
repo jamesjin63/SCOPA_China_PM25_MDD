@@ -1,0 +1,10 @@
+data/*
+!data/README.md
+results/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env*
+.Rhistory
+.RData
